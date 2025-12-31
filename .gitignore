@@ -1,0 +1,347 @@
+# ===========================
+# Virtual Environments
+# ===========================
+.venv/
+venv/
+venv_lstm/
+venv_shap/
+env/
+ENV/
+
+# ===========================
+# Python
+# ===========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ===========================
+# Large Data Files
+# ===========================
+# Raw IoT dataset (5.2GB)
+new_iot_dataset/
+*.csv.gz
+*.parquet
+
+# Cleaned/processed data
+cleaned_data/
+extracted_sensors/
+
+# ===========================
+# ML Results (Regenerable)
+# ===========================
+ml_results_*/
+lstm_results/
+lstm_3fold_results/
+catboost_results/
+catboost_3fold_results/
+chronos_results_*/
+conformal_results_*/
+shap_results/
+statistical_tests_results/
+exploration_results/
+exploration_results_full/
+experiment_logs/
+cross_sensor_winners/
+4_sensor_analysis/
+sensor2_analysis/
+multi_horizon_analysis/
+042_family_predictions/
+
+# CatBoost training logs
+catboost_info/
+analysis/catboost_info/
+
+# Automation scripts (internal)
+automation/
+
+# ===========================
+# Model Files
+# ===========================
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.h5
+*.keras
+*.onnx
+
+# ===========================
+# PDF Papers (Copyright)
+# ===========================
+papers_pdf/
+
+# ===========================
+# IDE & Editor
+# ===========================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# ===========================
+# macOS
+# ===========================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# ===========================
+# Windows
+# ===========================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ===========================
+# Jupyter Notebooks
+# ===========================
+.ipynb_checkpoints/
+*.ipynb
+
+# ===========================
+# Logs & Temp Files
+# ===========================
+*.log
+*.tmp
+*.temp
+*.bak
+
+# ===========================
+# Environment Variables
+# ===========================
+.env
+.env.local
+.env.*.local
+*.env
+
+# ===========================
+# Matplotlib Cache
+# ===========================
+.matplotlib/
+
+# ===========================
+# Claude Code Config
+# ===========================
+.claude/
+
+# ===========================
+# Generated Documentation & Reports
+# ===========================
+# Exclude all auto-generated markdown reports
+CITATION_*.md
+PAPER_ANALYSIS_*.md
+SESSION_SUMMARY_*.md
+INTRODUCTION_*.md
+FINAL_*.md
+*_REPORT*.md
+*_STATUS*.md
+*_SUMMARY*.md
+*_RESULTS*.md
+*_ANALYSIS*.md
+*_COMPLETE*.md
+*_VERIFICATION*.md
+*_CORRECTIONS*.md
+*_FINDINGS*.md
+*_MAPPING*.md
+*_RATIONALE*.md
+*_INVENTORY*.md
+*_CHECKLIST*.md
+*_PLAN*.md
+*_UPDATE*.md
+*_OVERVIEW*.md
+*_REFERENCE*.md
+*_COMPARISON*.md
+*_VALIDATION*.md
+*_METHODOLOGY*.md
+*_FEASIBILITY*.md
+*_COMPATIBILITY*.md
+*_QUICKSTART*.md
+*_DELIVERABLES*.md
+*_EXPERIMENTS*.md
+*_STRATEGY*.md
+*_JUSTIFICATION*.md
+*_REVISIONS*.md
+*_PAPERS*.md
+*_GAP*.md
+*_USE_CASES*.md
+*_EXAMPLE*.md
+*_ACTION*.md
+*_BUGS*.md
+*_REVIEW*.md
+*_SCOPE*.md
+*_PIPELINE*.md
+*_INFO*.md
+*_CLEANING*.md
+*_SENSORS*.md
+*_TRAINING*.md
+
+# Exclude Greek documentation
+*_GR.md
+*_GREEK.md
+
+# Text files (notes)
+*.txt
+
+# Keep ONLY these essential docs
+!README.md
+!README_GITHUB.md
+!QUICK_START.md
+!ML_PIPELINE_README.md
+!requirements*.txt
+
+# ===========================
+# Temporary Analysis Files
+# ===========================
+*.html
+ensemble_analysis.csv
+feature_importance_*.csv
+temporal_patterns.csv
+summary_h*.csv
+model_comparison_*.csv
+literature_review_references.csv
+COMPLETE_RESULTS.csv
+NODE042V2_RESULTS.csv
+
+# ===========================
+# Citation/Paper Verification (Thesis-specific)
+# ===========================
+verify_citations.py
+deep_citation_verification.py
+final_citation_verification.py
+extract_paper_details.py
+paper_details_extract.txt
+
+# ===========================
+# Misc Generated Files
+# ===========================
+BEFORE_AFTER_AGENT.md
+HOW_TO_RUN_CLAUDE_AGENT.md
+NEW_MODELS_README.md
+WHATS_READY_TO_RUN.md
+CORRECTIONS_NEEDED.md
+
+# ===========================
+# Images (Generated plots)
+# ===========================
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# ===========================
+# Excel Files
+# ===========================
+*.xlsx
+*.xls
+
+# ===========================
+# Large JSON Files
+# ===========================
+CONSOLIDATED_*.json
+STATISTICAL_TESTS_*.json
+
+# ===========================
+# ARCHIVE FOLDERS (Old Results)
+# ===========================
+ARCHIVE_*/
+FINAL_RESULTS_*/
+UNIFIED_RESULTS/
+STATISTICAL_ANALYSIS/
+PAPER_TABLES/
+results_backup*/
+
+# ===========================
+# Experimental/Test Scripts (not core)
+# ===========================
+test_*.py
+*_debug.py
+*_3fold.py
+train_*.py
+retrain_*.py
+analyze_*.py
+compare_*.py
+benchmark_*.py
+select_*.py
+create_*.py
+add_*.py
+find_*.py
+explore_*.py
+extract_sensors.py
+comprehensive_*.py
+
+# ===========================
+# Old/Duplicate Run Scripts
+# ===========================
+run_all_models_*.py
+run_*_experiments.py
+run_cross_*.py
+run_full_*.py
+run_ml_*.sh
+run_*_tests*.py
+run_comprehensive_*.py
+run_models_*.py
+process_*.sh
+install_*.sh
+run_analysis.sh
+run_3phase_experiments.sh
+
+# ===========================
+# Misc Scripts (not core)
+# ===========================
+ml_runner_interactive.py
+ml_trainer_ui.py
+ml_trainer_web.py
+watts_experiments.yaml
+.python-version
+compare_models.sh
+run_full_analysis.sh
+generate_paper_tables.py
+merge_results.py
+
+# ===========================
+# Documentation (keep only README.md)
+# ===========================
+DATA.md
+QUICK_START.md
+README_GITHUB.md
+TABLES_FOR_PAPER.md
+ML_PIPELINE_README.md
+INNOVATION_AGENT_DESIGN.md
+
+# ===========================
+# Duplicate Requirements
+# ===========================
+requirements_full.txt
+requirements_thesisml.txt
+
+# ===========================
+# Analysis & Logs Folders
+# ===========================
+analysis/
+ml_logs/
+logs/

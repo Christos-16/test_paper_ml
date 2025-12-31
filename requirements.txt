@@ -1,0 +1,31 @@
+# Core dependencies (pinned for reproducibility)
+# Generated: December 2025
+# Python version: see .python-version
+
+# Data processing
+pandas==2.3.3
+numpy==2.3.4
+
+# Visualization
+matplotlib==3.10.7
+seaborn==0.13.2
+plotly==6.3.1
+
+# Machine Learning
+scikit-learn==1.7.2
+lightgbm==4.6.0
+xgboost==3.1.1
+catboost==1.2.8
+ngboost==0.5.7
+
+# Time Series
+prophet==1.2.1
+statsmodels==0.14.5
+
+# Deep Learning
+torch==2.9.0
+
+# Utilities
+PyYAML==6.0.3
+questionary==2.1.1
+rich==14.2.0
